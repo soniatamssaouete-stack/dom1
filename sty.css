@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.item-name {
+  width: 100px;
+}
+
+.item-price {
+  width: 50px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+}
+
+.quantity {
+  margin: 0 5px;
+}
+
+button {
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.like-btn {
+  color: grey;
+  font-size: 18px;
+}
+
+.like-btn.liked {
+  color: red;
+}
+
+#total {
+  margin-top: 20px;
+  font-weight: bold;
+}

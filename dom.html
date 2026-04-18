@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Panier d'achat</title>
+  <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+  <h1>Mon Panier</h1>
+
+  <div class="cart-item">
+    <span class="item-name">Produit A</span>
+    <span class="item-price">20</span> €
+    <div class="quantity-controls">
+      <button class="minus-btn">-</button>
+      <span class="quantity">1</span>
+      <button class="plus-btn">+</button>
+    </div>
+    <button class="delete-btn">Supprimer</button>
+    <button class="like-btn">♥</button>
+  </div>
+
+  <div class="cart-item">
+    <span class="item-name">Produit B</span>
+    <span class="item-price">15</span> €
+    <div class="quantity-controls">
+      <button class="minus-btn">-</button>
+      <span class="quantity">2</span>
+      <button class="plus-btn">+</button>
+    </div>
+    <button class="delete-btn">Supprimer</button>
+    <button class="like-btn">♥</button>
+  </div>
+
+  <div class="cart-item">
+    <span class="item-name">Produit C</span>
+    <span class="item-price">30</span> €
+    <div class="quantity-controls">
+      <button class="minus-btn">-</button>
+      <span class="quantity">1</span>
+      <button class="plus-btn">+</button>
+    </div>
+    <button class="delete-btn">Supprimer</button>
+    <button class="like-btn">♥</button>
+  </div>
+
+  <div id="total">
+    Total : <span id="total-price">0 €</span>
+  </div>
+
+  <script src="dom.js"></script>
+</body>
+</html>
